@@ -1,0 +1,152 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('./fonts/Montserrat/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('./fonts/Montserrat/Montserrat/Montserrat-Italic-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: italic;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.col-6 {
+    width: 50%;
+}
+
+//////////// START HEADER //////////// 
+.header {
+    margin-top: 25px;
+
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__logo {
+        width: 120px;
+    }
+
+    &__menu {
+        width: 580px;
+
+        &-list {
+            display: flex;
+            justify-content: space-between;
+            list-style: none;
+        }
+
+        &-link {
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 140%;
+            color: #72727E;
+            text-decoration: none;
+            cursor: pointer;
+            transition: 0.3s all linear;
+        }
+
+        li:hover &-link {
+            color: #446DF6;
+        }
+
+        &-line {
+            width: 0%;
+            height: 3px;
+            background-color: #446DF6;
+            transition: 0.3s all linear;
+            border-radius: 3px;
+        }
+
+        li:hover &-line {
+            width: 100%;
+        }
+    }
+
+    &__button {
+        padding: 12px;
+        border: 2px solid #E5E5E5;
+        background-color: #FFFFFF;
+        border-radius: 10px;
+        cursor: pointer;
+        font-family: Montserrat;
+        font-style: Medium;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 140%;
+        color: #446DF6;
+    }
+
+    &__button:hover {
+        transition: .8s;
+        background-color: #446DF6;
+        color: #E5E5E5;
+    }
+
+}
+
+//////////// END HEADER  //////////// 
+//////////// START BANNER  //////////// 
+.banner {
+    margin-top: 25px;
+
+    &__container {
+        display: flex;
+    }
+
+    &__col {
+        width: 620px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        &-title {
+            font-weight: 700;
+            font-size: 36px;
+            line-height: 125%;
+            color: #141B41;
+            text-wrap: balance;
+            margin-top: 123px;
+        }
+
+        &-text {
+            width: 525px;
+            height: 93px;
+            font-weight: 400;
+            font-size: 24px;
+            line-height: 140%;
+            color: #72727E;
+            margin-top: 20px;
+        }
+
+        &-button {
+            margin-top: 30px;
+            
+        }
+    }
+
+    &__image {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+//////////// END BANNER  ///////////// 
